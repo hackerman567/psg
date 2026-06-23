@@ -1,0 +1,8 @@
+{
+  "name": "Remix: PSG CSE Industry \u0026 Innovation Zone",
+  "description": "The showcase portal for Zone 6 \u0026 7: Industry and Innovation Zone at the Department of Computer Science \u0026 Engineering, PSG College of Technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
